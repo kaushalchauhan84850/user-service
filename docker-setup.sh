@@ -17,5 +17,8 @@ echo "==> Versions:"
 sudo docker --version
 sudo docker compose version
 
+echo "==> Starting profile-service stack..."
+sudo docker compose up -d
+
 echo ""
 echo "Done. Run 'newgrp docker' (or log out & back in) to use docker without sudo."
